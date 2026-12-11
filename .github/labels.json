@@ -1,0 +1,17 @@
+[
+  {
+    "name": "ready",
+    "color": "194bc1",
+    "description": "Agent may pick this up and open a pull request"
+  },
+  {
+    "name": "needs-jp",
+    "color": "936bf6",
+    "description": "Waiting on JP's answer or decision"
+  },
+  {
+    "name": "later",
+    "color": "7f3302",
+    "description": "Parked idea, not to be worked on yet"
+  }
+]
